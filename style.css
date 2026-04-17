@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+/* BASE */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* NAVBAR */
+.nav {
+  width: 100%;
+  height: 48px;
+  background: #f5f5f7;
+}
+
+.nav-inner {
+  width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.menu {
+  list-style: none;
+  text-align: center;
+  line-height: 48px;
+}
+
+.menu li {
+  display: inline-block;
+  margin: 0 14px;
+  font-size: 13px;
+  color: #1d1d1f;
+}
+
+.icon {
+  width: 16px;
+  vertical-align: middle;
+}
+
+.nav-inner > img {
+  position: absolute;
+  left: 0;
+  top: 16px;
+}
+
+.icons {
+  position: absolute;
+  right: 0;
+  top: 16px;
+}
+
+.icons img {
+  margin-left: 18px;
+}
+
+/* STRIP */
+.strip {
+  text-align: center;
+  font-size: 14px;
+  padding: 10px;
+  background: #fafafa;
+  color: #1d1d1f;
+}
+
+.strip span {
+  color: #0066cc;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding-top: 60px;
+
+  min-height: calc(100% - 98px);
+
+  /* BACKGROUND IMAGE ADDED */
+  background-image: url(Bgimg.png);
+  background-size: cover;
+  margin-top: 40px;
+  /* background-position: center; */
+  background-position: center calc(100% - 20px);
+  background-repeat: no-repeat;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 24px;
+  color: #6e6e73;
+}
+
+/* BUTTONS */
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 16px;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.primary {
+  background: #0071e3;
+  color: white;
+}
+
+.outline {
+  border: 1px solid #0071e3;
+  color: #0071e3;
+}
+
+/* PHONES */
+.phones {
+  margin-top: 40px;
+  height: 100%;
+  width: 100%;
+  /* background-size: cover; */
+  background-position: center;
+  /* background-position: calc(100% - 20px); */
+  margin-left: calc(100px);
+}
+
+.phones img {
+  width: 100%;
+  max-width: 900px;
+}
